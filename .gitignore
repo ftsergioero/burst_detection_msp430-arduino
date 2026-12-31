@@ -53,3 +53,19 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# MSP430 / Code Composer Studio: estos si hacen falta
+!*.cmd
+!*.lib
+!*.a
+Debug/
+Release/
+.launches/
+.settings/
+
+# Python y pruebas
+__pycache__/
+TESTS/build/
+
+# Grabaciones de presion: no se publican (ver DATA/README.md)
+DATA/signals/*
