@@ -66,6 +66,17 @@ Release/
 # Python y pruebas
 __pycache__/
 TESTS/build/
+TESTS/resultados_placa.csv
 
 # Grabaciones de presion: no se publican (ver DATA/README.md)
 DATA/signals/*
+DATA/entrenamiento/
+DATA/prueba/
+DATA/*.tar.gz
+MSP430/detector/src/grabaciones.c
+
+# Historial de la interfaz de entrenamiento
+MODEL/ejecuciones/
+
+# Configuracion local
+.env
