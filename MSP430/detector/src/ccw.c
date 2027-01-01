@@ -113,7 +113,7 @@ static void interpolar(const _q15 *x, uint16_t n_x, _q15 *y, uint16_t n_y)
     }
 }
 
-void ccw_extraer(const _q15 *ventana, float *caract)
+void ccw_extraer_q15(const _q15 *ventana, _q15 *caract)
 {
     msp_mpy_q15_params mpy;
     msp_abs_q15_params mod;
@@ -144,7 +144,16 @@ void ccw_extraer(const _q15 *ventana, float *caract)
     mod.length = CCW_NUM_CARACT;
     msp_checkStatus(msp_abs_q15(&mod, ccw, ccw));
 
+    memcpy(caract, ccw, sizeof(ccw));
+}
+
+void ccw_extraer(const _q15 *ventana, float *caract)
+{
+    _q15 q[CCW_NUM_CARACT];
+    uint16_t i;
+
+    ccw_extraer_q15(ventana, q);
     for (i = 0; i < CCW_NUM_CARACT; i++) {
-        caract[i] = (float)ccw[i] / 32768.0f;
+        caract[i] = (float)q[i] / 32768.0f;
     }
 }

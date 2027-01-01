@@ -12,4 +12,7 @@
  * entrenamiento. caract: CCW_NUM_CARACT valores en [0, 1). */
 void ccw_extraer(const _q15 *ventana, float *caract);
 
+/* Lo mismo, con los valores en Q15 sin convertir. */
+void ccw_extraer_q15(const _q15 *ventana, _q15 *caract);
+
 #endif
