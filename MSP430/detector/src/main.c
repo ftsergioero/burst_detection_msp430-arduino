@@ -54,8 +54,8 @@ int main(void)
     for (;;) {
         int hay_sensor, rearmar;
 
-        placa_vigilante();
         adquisicion_esperar();
+        placa_vigilante();          /* despues de esperar: la primera ventana tarda 2 s */
         rearmar = placa_rearme() | (serie_leer() == 'r');
 
         hay_sensor = adquisicion_hay_sensor();
