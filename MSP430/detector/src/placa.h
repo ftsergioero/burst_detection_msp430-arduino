@@ -25,7 +25,7 @@ int placa_rearme(void);
 /* S2 (P5.5), mantenido al encender: autoprueba. */
 int placa_autoprueba(void);
 
-/* Si no se refresca cada segundo, el micro se reinicia. */
+/* Arranca o refresca el vigilante: si pasa 1 s sin llamarla, el micro se reinicia. */
 void placa_vigilante(void);
 
 #endif
