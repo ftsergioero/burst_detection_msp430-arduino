@@ -167,6 +167,7 @@ SECTIONS
     } > 0x4000
 
     .cinit            : {}  > FRAM          /* Initialization tables             */
+    .grabaciones      : {}  > FRAM2         /* Senales de la autoprueba          */
     .binit            : {}  > FRAM          /* Boot-time Initialization tables   */
     .pinit            : {}  > FRAM          /* C++ Constructor tables            */
     .init_array       : {}  > FRAM          /* C++ Constructor tables            */
